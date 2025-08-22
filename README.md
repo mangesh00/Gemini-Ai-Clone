@@ -7,7 +7,7 @@
 📖 **Description**
 ---------------
 
-This project is a Node.js implementation of [briefly describe the project's purpose]. It uses a combination of [list the technologies used] to [list the project's functionalities]. The project is designed to be [mention the project's scalability, flexibility, or other notable features].
+Gemini AI Clone is a Node.js-based conversational AI system inspired by Google’s Gemini AI. It is designed to replicate core functionalities such as text and voice-based interactions, natural language understanding, and IoT device integration.
 
 The project consists of several features, including [list the features]. These features allow users to [list the user actions or scenarios].
 
